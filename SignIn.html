@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+
+    <div class="logo">
+        <h2>MyApp</h2>
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="SignUp.html">Signup</a></li>
+    </ul>
+
+    <!-- Logout Dropdown -->
+    <div class="logout-wrapper">
+        <button class="logout-btn" onclick="toggleMenu()">Logout ⮟</button>
+
+        <div class="logout-menu" id="logoutMenu">
+            <p>Do you want to logout?</p>
+            <button onclick="logout()">Yes Logout</button>
+        </div>
+    </div>
+
+</div>

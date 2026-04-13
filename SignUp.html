@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Signup Page</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+   <h2>Create Account</h2>
+   <button>Register</button>
+   <h2>Create Your Account</h2>
+
+    <form onsubmit="return validateSignup()">
+
+        <label>Full Name:</label>
+        <input type="text" id="name">
+        <span id="nameError" class="error"></span>
+
+        <label>Email:</label>
+        <localStorage.setItem("email", email);>
+        <localStorage.setItem("password", password);>
+
+        <label>Phone Number:</label>
+        <input type="text" id="phone">
+        <span id="phoneError" class="error"></span>
+
+        <label>City:</label>
+        <input type="text" id="city">
+        <span id="cityError" class="error"></span>
+
+        <label>Password:</label>
+        <input type="password" id="password">
+
+        <!-- Show Password -->
+        <div class="show-password">
+            <input type="checkbox" onclick="togglePassword()">
+            <label>Show Password</label>
+        </div>
+
+        <label>Confirm Password:</label>
+        <input type="password" id="confirmPassword">
+        <span id="confirmError" class="error"></span>
+
+        <button type="submit">Signup</button>
+
+        <p>
+            Already have an account?
+            <a href="SignIn.html">SignIn here</a>
+        </p>
+
+    </form>
+
+</div>
+
+<script src="js/index.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Travel App</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            margin: 0;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #007bff;
+            color: white;
+            padding: 15px 20px;
+        }
+
+        .content {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .card {
+            display: inline-block;
+            width: 200px;
+            margin: 15px;
+            padding: 15px;
+            background-color: white;
+            box-shadow: 0 0 8px #ccc;
+            border-radius: 8px;
+        }
+
+        .logout-btn {
+            padding: 8px 14px;
+            background-color: red;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .logout-btn:hover {
+            background-color: darkred;
+        }
+
+        .welcome-text {
+            margin-right: 10px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+
+    <h2>Travel App</h2>
+
+    <div>
+        <span id="welcomeUser" class="welcome-text"></span>
+        <button class="logout-btn" onclick="logout()">Logout</button>
+    </div>
+
+</div>
+
+<!-- Main Content -->
+<div class="content">
+
+    <h3>Popular Destinations</h3>
+
+    <div class="card">
+        <h4>Chennai</h4>
+        <p>Beautiful Beaches</p>
+    </div>
+
+    <div class="card">
+        <h4>Goa</h4>
+        <p>Best Tourist Place</p>
+    </div>
+
+    <div class="card">
+        <h4>Delhi</h4>
+        <p>Historic City</p>
+    </div>
+
+</div>
+
+<script>
+/* Show username in navbar */
+window.onload = function() {
+
+    var name = localStorage.getItem("userName");
+
+    if (name) {
+        document.getElementById("welcomeUser").innerHTML =
+            "Welcome, " + name;
+    }
+
+};
+
+/* Logout function */
+function logout() {
+    alert("Logged out successfully!");
+    window.location.href = "SignIn.html";
+}
+</script>
+
+</body>
+</html>
